@@ -17,8 +17,6 @@
 
 </div>
 
----
-
 Presentación
 La Plataforma Web PMC es un sistema institucional desarrollado con el propósito de centralizar, organizar y dar seguimiento a los procesos relacionados con el PMC.
 
@@ -201,6 +199,9 @@ Roles.
 Credenciales.
 Permisos.
 Acceso a información institucional.
+
+
+---
 
 
 
